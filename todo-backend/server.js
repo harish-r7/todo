@@ -9,6 +9,7 @@ app.use(cors());
 
 // get values from env (with fallbacks)
 const mongoUri = process.env.MONGO_URI || "mongodb://localhost:27017/mern-app";
+console.log("MONGO_URI is:", mongoUri);
 const port = process.env.PORT || 8000;
 
 // connect Mongo
