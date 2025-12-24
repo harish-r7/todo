@@ -8,7 +8,7 @@ export default function Todo() {
   const [message, setMessage] = useState("");
   const [editingId, setEditingId] = useState(null);
 
-  const apiUrl = "srv-d4sphochg0os738bsg80";
+  const apiUrl = "https://todo-2-hpdc.onrender.com";
 
   // load all todos on mount
   useEffect(() => {
